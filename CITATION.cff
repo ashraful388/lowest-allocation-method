@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "When using the Lowest Allocation Method, cite the original article below. Record the code commit for reproducibility."
+title: "Lowest Allocation Method for the transportation problem"
+authors:
+  - name: "Lowest Allocation Method reproduction project"
+repository-code: "https://github.com/ashraful388/lowest-allocation-method"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Babu
+      given-names: "Md. Ashraful"
+    - family-names: Helal
+      given-names: "Md. Abu"
+    - family-names: Hasan
+      given-names: "Mohammad Sazzad"
+    - family-names: Das
+      given-names: "Utpal Kanti"
+  title: "Lowest Allocation Method (LAM): A New Approach to Obtain Feasible Solution of Transportation Model"
+  journal: "International Journal of Scientific & Engineering Research"
+  year: 2013
+  volume: 4
+  issue: 11
+  start: 1344
+  end: 1348
